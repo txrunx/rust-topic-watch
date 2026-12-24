@@ -13,6 +13,7 @@ mod input;
 mod jobs;
 mod markdown;
 mod public_web;
+mod robots;
 #[cfg(test)]
 mod tests;
 mod ui;
